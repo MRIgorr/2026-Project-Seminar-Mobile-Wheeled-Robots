@@ -1,0 +1,513 @@
+[INFO] [launch]: All log files can be found below /home/mrigor/.ros/log/2026-12-16-20-39-36-519078-mrigor-QEMU-Virtual-Machine-319
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [webots_tcp_client-1]: process started with pid [322]
+[INFO] [robot_state_publisher-2]: process started with pid [323]
+[INFO] [static_transform_publisher-3]: process started with pid [324]
+[INFO] [webots_controller_ground_truth_supervisor-4]: process started with pid [325]
+[INFO] [webots_controller_TurtleBot3Burger-5]: process started with pid [326]
+[INFO] [map_server-6]: process started with pid [327]
+[INFO] [amcl-7]: process started with pid [328]
+[INFO] [lifecycle_manager-8]: process started with pid [329]
+[INFO] [controller_server-9]: process started with pid [330]
+[INFO] [planner_server-10]: process started with pid [331]
+[INFO] [behavior_server-11]: process started with pid [332]
+[INFO] [bt_navigator-12]: process started with pid [333]
+[INFO] [lifecycle_manager-13]: process started with pid [334]
+[INFO] [rviz2-14]: process started with pid [335]
+[static_transform_publisher-3] [WARN] [1797453576.703070628] []: Old-style arguments are deprecated; see --help for new-style arguments
+[planner_server-10] [INFO] [1797453576.720994919] [planner_server]: 
+[planner_server-10] 	planner_server lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[static_transform_publisher-3] [INFO] [1797453576.722166253] [static_transform_publisher_y2VtmW2ZRMkKNbtd]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'base_link' to 'base_footprint'
+[lifecycle_manager-8] [INFO] [1797453576.734816711] [lifecycle_manager_localization]: Creating
+[robot_state_publisher-2] [INFO] [1797453576.735355169] [robot_state_publisher]: Robot initialized
+[planner_server-10] [INFO] [1797453576.736704544] [planner_server]: Creating
+[planner_server-10] [INFO] [1797453576.738178378] [global_costmap.global_costmap]: 
+[planner_server-10] 	global_costmap lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1797453576.742176336] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1797453576.745279878] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-13] [INFO] [1797453576.754595419] [lifecycle_manager_navigation]: Creating
+[controller_server-9] [INFO] [1797453576.761037128] [controller_server]: 
+[controller_server-9] 	controller_server lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-13] [INFO] [1797453576.762831086] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-9] [INFO] [1797453576.765371003] [controller_server]: Creating controller server
+[behavior_server-11] [INFO] [1797453576.767286461] [behavior_server]: 
+[behavior_server-11] 	behavior_server lifecycle node launched. 
+[behavior_server-11] 	Waiting on external lifecycle transitions to activate
+[behavior_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797453576.785996961] [local_costmap.local_costmap]: 
+[controller_server-9] 	local_costmap lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797453576.786572378] [local_costmap.local_costmap]: Creating Costmap
+[amcl-7] [INFO] [1797453576.791730919] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797453576.794951753] [amcl]: Creating
+[bt_navigator-12] [INFO] [1797453576.795111044] [bt_navigator]: 
+[bt_navigator-12] 	bt_navigator lifecycle node launched. 
+[bt_navigator-12] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-12] [INFO] [1797453576.797095461] [bt_navigator]: Creating
+[lifecycle_manager-8] [INFO] [1797453576.846554961] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1797453576.846577503] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797453576.849340544] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797453576.849467128] [map_server]: Creating
+[map_server-6] [INFO] [1797453576.850100086] [map_server]: Configuring
+[map_server-6] [INFO] [1797453576.850164294] [map_io]: Loading yaml file: /home/mrigor/install/practice_06/share/practice_06/maps/digits05.yaml
+[map_server-6] [INFO] [1797453576.850396211] [map_io]: resolution: 0.025
+[map_server-6] [INFO] [1797453576.850408211] [map_io]: origin[0]: -4
+[map_server-6] [INFO] [1797453576.850410794] [map_io]: origin[1]: -4
+[map_server-6] [INFO] [1797453576.850412753] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797453576.850414919] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797453576.850417128] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797453576.850420044] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797453576.850422378] [map_io]: negate: 0
+[map_server-6] [INFO] [1797453576.851705378] [map_io]: Loading image_file: /home/mrigor/install/practice_06/share/practice_06/maps/digits05.pgm
+[map_server-6] [INFO] [1797453576.855629336] [map_io]: Read map /home/mrigor/install/practice_06/share/practice_06/maps/digits05.pgm: 320 X 320 map @ 0.025 m/cell
+[lifecycle_manager-8] [INFO] [1797453576.862222294] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797453576.862819586] [amcl]: Configuring
+[amcl-7] [INFO] [1797453576.862927003] [amcl]: initTransforms
+[amcl-7] [INFO] [1797453576.865480169] [amcl]: initPubSub
+[lifecycle_manager-13] [INFO] [1797453576.867234919] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-13] [INFO] [1797453576.867283794] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-9] [INFO] [1797453576.867545169] [controller_server]: Configuring controller interface
+[controller_server-9] [INFO] [1797453576.867570794] [controller_server]: getting progress checker plugins..
+[controller_server-9] [INFO] [1797453576.867695836] [controller_server]: getting goal checker plugins..
+[controller_server-9] [INFO] [1797453576.867833211] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-9] [INFO] [1797453576.867912544] [local_costmap.local_costmap]: Configuring
+[amcl-7] [INFO] [1797453576.873667836] [amcl]: Subscribed to map topic.
+[controller_server-9] [INFO] [1797453576.879402545] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[lifecycle_manager-8] [INFO] [1797453576.881225003] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797453576.881490628] [map_server]: Activating
+[map_server-6] [INFO] [1797453576.881995711] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797453576.882513503] [amcl]: Received a 320 X 320 map @ 0.025 m/pix
+[controller_server-9] [INFO] [1797453576.890893545] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-9] [INFO] [1797453576.895254503] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797453576.895267295] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-9] [INFO] [1797453576.895692003] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[rviz2-14] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-mrigor'
+[controller_server-9] [INFO] [1797453576.919426336] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-9] [INFO] [1797453576.922335295] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-9] [INFO] [1797453576.924658378] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-9] [INFO] [1797453576.925284545] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-9] [INFO] [1797453576.929117086] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-9] [INFO] [1797453576.948652878] [controller_server]: Created internal controller for rotation shimming: FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-9] [INFO] [1797453576.949632211] [controller_server]: Setting transform_tolerance to 0.200000
+[webots_controller_TurtleBot3Burger-5] Cannot connect to Webots instance, retrying for another 50 seconds...
+[webots_controller_ground_truth_supervisor-4] Cannot connect to Webots instance, retrying for another 50 seconds...
+[controller_server-9] [INFO] [1797453576.961953836] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-9] [INFO] [1797453576.962577920] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.962683920] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-9] [INFO] [1797453576.963085753] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.963147420] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-9] [INFO] [1797453576.963268045] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.963311503] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-9] [INFO] [1797453576.963655086] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.963718253] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-9] [INFO] [1797453576.963946045] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.964026545] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-9] [INFO] [1797453576.964248795] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.964303253] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-9] [INFO] [1797453576.964394711] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453576.964418961] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-13] [INFO] [1797453576.968010961] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-10] [INFO] [1797453576.968114170] [planner_server]: Configuring
+[planner_server-10] [INFO] [1797453576.968128628] [global_costmap.global_costmap]: Configuring
+[planner_server-10] [INFO] [1797453576.972271253] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-10] [INFO] [1797453576.976450711] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-10] [INFO] [1797453576.977190420] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-10] [INFO] [1797453576.977199253] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-10] [INFO] [1797453576.978413420] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-10] [INFO] [1797453576.987419170] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-10] [INFO] [1797453576.987443795] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1797453576.987811378] [planner_server]: Planner Server has GridBased  planners available.
+[planner_server-10] [INFO] [1797453576.988598170] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 320 X 320 at 0.025000 m/pix
+[lifecycle_manager-8] [INFO] [1797453576.989180295] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797453576.989339086] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797453576.989939628] [amcl]: Activating
+[amcl-7] [INFO] [1797453576.989963586] [amcl]: initialPoseReceived
+[amcl-7] [INFO] [1797453576.990063711] [amcl]: Setting pose (0.000000): 0.000 -2.400 0.000
+[amcl-7] [INFO] [1797453576.990288295] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797453576.993647170] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-11] [INFO] [1797453576.994073628] [behavior_server]: Configuring
+[behavior_server-11] [INFO] [1797453576.995906503] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-11] [INFO] [1797453576.998196420] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-11] [INFO] [1797453576.999372836] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-11] [INFO] [1797453577.000603461] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-11] [INFO] [1797453577.003086670] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-11] [INFO] [1797453577.009506920] [behavior_server]: Configuring spin
+[behavior_server-11] [INFO] [1797453577.014698420] [behavior_server]: Configuring backup
+[behavior_server-11] [INFO] [1797453577.016872628] [behavior_server]: Configuring drive_on_heading
+[behavior_server-11] [INFO] [1797453577.017745753] [behavior_server]: Configuring assisted_teleop
+[behavior_server-11] [INFO] [1797453577.021815211] [behavior_server]: Configuring wait
+[lifecycle_manager-13] [INFO] [1797453577.029122628] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-12] [INFO] [1797453577.029667211] [bt_navigator]: Configuring
+[bt_navigator-12] [INFO] [1797453577.033197420] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[lifecycle_manager-8] [INFO] [1797453577.093356253] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-8] [INFO] [1797453577.093378003] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1797453577.093381795] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-12] [INFO] [1797453577.132070211] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-13] [INFO] [1797453577.146769170] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-9] [INFO] [1797453577.146949461] [controller_server]: Activating
+[controller_server-9] [INFO] [1797453577.146968420] [local_costmap.local_costmap]: Activating
+[controller_server-9] [INFO] [1797453577.146972836] [local_costmap.local_costmap]: Checking transform
+[controller_server-9] [INFO] [1797453577.146997545] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453577.666337753] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453578.147643878] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453578.329337545] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-14] [INFO] [1797453578.329742087] [rviz2]: OpenGl version: 2.1 (GLSL 1.2)
+[rviz2-14] [INFO] [1797453578.373164712] [rviz2]: Stereo is NOT SUPPORTED
+[controller_server-9] [INFO] [1797453578.647900420] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453579.147195212] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453579.335505337] [rviz2]: Trying to create a map of size 320 x 320 using 1 swatches
+[rviz2-14] [ERROR] [1797453579.363040712] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+[rviz2-14] rviz/glsl120/indexed_8bit_image.frag
+[rviz2-14]  GLSL link result : 
+[rviz2-14] active samplers with a different type refer to the same texture image unit
+[robot_state_publisher-2] [INFO] [1797453579.465105046] [robot_state_publisher]: Robot initialized
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.576600254] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453579.576707046] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.584208129] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453579.584557379] [TurtleBot3Burger]: Desired controller update period (20ms / 50Hz) is different from the Webots timestep (32ms). Please adjust the `update_rate` parameter in the `controller_manager` or the `basicTimeStep` parameter in the Webots `WorldInfo` node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.585606462] [controller_manager]: Received robot description from topic.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.585636921] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589424004] [controller_manager]: Initialize hardware 'WebotsControl' 
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453579.589451379] [controller_manager.hardware_component.system.WebotsControl]: Executor is not available during hardware component initialization for 'WebotsControl'. Skipping node creation!
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589475254] [controller_manager]: Successful initialization of hardware 'WebotsControl'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589525421] [controller_manager]: Activating component 'WebotsControl'.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589530421] [resource_manager]: 'configure' hardware 'WebotsControl' 
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589532837] [resource_manager]: Successful 'configure' of hardware 'WebotsControl'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589535546] [resource_manager]: 'activate' hardware 'WebotsControl' 
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589539712] [resource_manager]: Successful 'activate' of hardware 'WebotsControl'
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453579.589551504] [controller_manager]: Component 'WebotsControl' does not have read or write statistics initialized, skipping registration.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.589554379] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[controller_server-9] [INFO] [1797453579.648242504] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.828472879] [plugin_node_example]:   - properties: {'parameterExample': 'someValue'}
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.828644504] [plugin_node_example]:   - robot name: TurtleBot3Burger
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.828772504] [plugin_node_example]:   - basic timestep: 32
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.829049421] [plugin_node_example]:   - is supervisor? False
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453579.830677046] [TurtleBot3Burger]: Controller successfully connected to robot in Webots simulation.
+[INFO] [spawner-15]: process started with pid [552]
+[INFO] [spawner-16]: process started with pid [553]
+[webots_controller_ground_truth_supervisor-4] [INFO] [1797453579.900735754] [ground_truth_supervisor]: Controller successfully connected to robot in Webots simulation.
+[controller_server-9] [INFO] [1797453580.147059838] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.186159004] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.186188879] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453580.193683004] [controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.193730713] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml --param use_sim_time:=true 
+[spawner-16] [INFO] [1797453580.227424004] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.231747129] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.231816463] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.265086254] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.288631838] [controller_manager]: Successfully switched controllers!
+[spawner-16] [INFO] [1797453580.321368838] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [spawner-16]: process has finished cleanly [pid 553]
+[controller_server-9] [INFO] [1797453580.647067255] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawner-15] [INFO] [1797453580.770672921] [spawner_diffdrive_controller]: Setting controller param "node_options_args" to "['-p', 'diffdrive_controller:wheel_separation_multiplier:=1.1']" for diffdrive_controller
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.772548380] [controller_manager]: Loading controller : 'diffdrive_controller' of type 'diff_drive_controller/DiffDriveController'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.772950838] [controller_manager]: Loading controller 'diffdrive_controller'
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453580.776832380] [controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.776972213] [controller_manager]: Controller 'diffdrive_controller' node arguments: --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml --param use_sim_time:=true --ros-args -p diffdrive_controller:wheel_separation_multiplier:=1.1 
+[spawner-15] [INFO] [1797453580.800138671] [spawner_diffdrive_controller]: Loaded diffdrive_controller
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.811516171] [controller_manager]: Configuring controller: 'diffdrive_controller'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.834973671] [controller_manager]: Activating controllers: [ diffdrive_controller ]
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453580.868585838] [controller_manager]: Successfully switched controllers!
+[spawner-15] [INFO] [1797453580.899977963] [spawner_diffdrive_controller]: Configured and activated diffdrive_controller
+[INFO] [spawner-15]: process has finished cleanly [pid 552]
+[controller_server-9] [INFO] [1797453581.147097213] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453581.351327588] [diffdrive_controller]: Velocity command timed out. Braking.
+[amcl-7] [INFO] [1797453581.448541713] [amcl]: createLaserObject
+[controller_server-9] [INFO] [1797453581.647944963] [local_costmap.local_costmap]: start
+[controller_server-9] [INFO] [1797453581.849106964] [controller_server]: Activating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-9] [INFO] [1797453581.849166505] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797453581.952455005] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797453581.952482714] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-10] [INFO] [1797453581.952612922] [planner_server]: Activating
+[planner_server-10] [INFO] [1797453581.952653589] [global_costmap.global_costmap]: Activating
+[planner_server-10] [INFO] [1797453581.952663047] [global_costmap.global_costmap]: Checking transform
+[planner_server-10] [INFO] [1797453581.952706255] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 2.016000 but the earliest data is at time 2.536000, when looking up transform from frame [base_link] to frame [map]
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453582.382937922] [diffdrive_controller]: Velocity command timed out. Braking.
+[planner_server-10] [INFO] [1797453582.452863380] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 2.528000 but the earliest data is at time 2.536000, when looking up transform from frame [base_link] to frame [map]
+[rviz2-14] [INFO] [1797453582.605470339] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 0.416 for reason 'discarding message because the queue is full'
+[planner_server-10] [INFO] [1797453582.952920922] [global_costmap.global_costmap]: start
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453583.455656714] [diffdrive_controller]: Velocity command timed out. Braking.
+[rviz2-14] [INFO] [1797453583.983606715] [rviz2]: Trying to create a map of size 320 x 320 using 1 swatches
+[planner_server-10] [INFO] [1797453584.003150631] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1797453584.004433465] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797453584.107583923] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797453584.107605923] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-11] [INFO] [1797453584.107768298] [behavior_server]: Activating
+[behavior_server-11] [INFO] [1797453584.107787256] [behavior_server]: Activating spin
+[behavior_server-11] [INFO] [1797453584.107802090] [behavior_server]: Activating backup
+[behavior_server-11] [INFO] [1797453584.107806715] [behavior_server]: Activating drive_on_heading
+[behavior_server-11] [INFO] [1797453584.107811048] [behavior_server]: Activating assisted_teleop
+[behavior_server-11] [INFO] [1797453584.107829673] [behavior_server]: Activating wait
+[behavior_server-11] [INFO] [1797453584.107843756] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797453584.210657298] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797453584.210677881] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-12] [INFO] [1797453584.211179465] [bt_navigator]: Activating
+[bt_navigator-12] [INFO] [1797453584.241579173] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797453584.345008715] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-13] [INFO] [1797453584.345043048] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-13] [INFO] [1797453584.345048381] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453584.488039298] [diffdrive_controller]: Velocity command timed out. Braking.
+[bt_navigator-12] [INFO] [1797453584.523124965] [bt_navigator]: Begin navigating from current location through 4 poses to (0.00, -1.65)
+[controller_server-9] [INFO] [1797453584.544319423] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [WARN] [1797453584.544363923] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-9] [WARN] [1797453584.544370881] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[rviz2-14] [INFO] [1797453585.455055549] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[controller_server-9] [INFO] [1797453585.644753507] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453586.644692174] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453587.644811883] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453588.744712717] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453589.744692342] [controller_server]: Passing new path to controller.
+[rviz2-14] [INFO] [1797453590.683026843] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 0.640 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453590.744685593] [controller_server]: Passing new path to controller.
+[rviz2-14] [INFO] [1797453591.205721760] [rviz2]: Message Filter dropping message: frame 'odom' at time 1.952 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453591.744693885] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453592.844694385] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453593.844685719] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453594.844683803] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453595.844682595] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453596.944694304] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453597.944684346] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453598.944684222] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453599.944694181] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453601.044688556] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453602.044685682] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453603.044685932] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453604.144686183] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453605.144680183] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453606.144711725] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453607.144688142] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453608.244697726] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453609.244732727] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453610.244690644] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453611.244691269] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453612.344704728] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453613.344704729] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453614.344694271] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453615.344731980] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453616.444695355] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453617.444706939] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453618.444711064] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453619.445563398] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453620.544691607] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453621.544690482] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453622.544688150] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453623.644698400] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453624.644687526] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453625.644736276] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453626.645611193] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453627.744983485] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453628.744719444] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453629.745050486] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453630.745447487] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453631.844703862] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453632.844774071] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453633.844770572] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453634.846252989] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453635.944726531] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453636.944796823] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453637.945360032] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453638.944723282] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453640.044774075] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453641.044974700] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453642.044762284] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453643.044702951] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453644.144720702] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453645.144999660] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453646.145392369] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453647.244794078] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453648.245560745] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453649.245065621] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453650.244721038] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453651.344709997] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453652.344716622] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453653.348384706] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453654.345340706] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453655.344722540] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453656.446220666] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453657.445251500] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453658.445099625] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453659.546537542] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453660.544921459] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453661.545426085] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453662.651290377] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453663.645295336] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453664.645347753] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453665.647027045] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453666.744985462] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453667.744715338] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453668.744708213] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453669.744708380] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453670.844743464] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453671.844738548] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453672.844735382] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453673.844724841] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453674.844959258] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453675.944709717] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453676.944750134] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453677.944741551] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453678.944709677] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453680.044987552] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453681.044736469] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453682.044749636] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453683.044797303] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453684.044761762] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453685.144752138] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453686.144709680] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453687.144742097] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453688.145839056] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453689.244706015] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453690.244708807] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453691.244819766] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453692.244717516] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453693.244709808] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453694.345291017] [controller_server]: Passing new path to controller.
+[controller_server-9] [ERROR] [1797453694.345841684] [controller_server]: Failed to make progress
+[controller_server-9] [WARN] [1797453694.351401101] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-9] [INFO] [1797453694.373824267] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-9] [INFO] [1797453694.374986017] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [WARN] [1797453694.497317767] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 7.8125 Hz.
+[controller_server-9] [INFO] [1797453695.298084351] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453696.397525726] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453697.397486060] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453698.397475727] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453699.397785603] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453700.497478770] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453701.497474771] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453702.497494271] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453703.497528813] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797453704.598325897] [controller_server]: Passing new path to controller.
+[controller_server-9] [ERROR] [1797453704.598775897] [controller_server]: Failed to make progress
+[controller_server-9] [WARN] [1797453704.598945980] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-9] [INFO] [1797453704.623427397] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-10] [INFO] [1797453704.624055439] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-10] [WARN] [1797453704.966471772] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 2.8409 Hz
+[controller_server-9] [INFO] [1797453704.983218272] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797453705.783763523] [controller_server]: Reached the goal!
+[bt_navigator-12] [INFO] [1797453705.815395523] [bt_navigator]: Goal succeeded
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453706.312369106] [diffdrive_controller]: Velocity command timed out. Braking.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+Failed to delete /tmp/webots-shared/practice05_drift_20261124_121617. Reason: [Errno 13] Permission denied: 'metadata.yaml'.
+[INFO] [rviz2-14]: sending signal 'SIGINT' to process[rviz2-14]
+[INFO] [lifecycle_manager-13]: sending signal 'SIGINT' to process[lifecycle_manager-13]
+[INFO] [bt_navigator-12]: sending signal 'SIGINT' to process[bt_navigator-12]
+[INFO] [behavior_server-11]: sending signal 'SIGINT' to process[behavior_server-11]
+[INFO] [planner_server-10]: sending signal 'SIGINT' to process[planner_server-10]
+[INFO] [controller_server-9]: sending signal 'SIGINT' to process[controller_server-9]
+[INFO] [lifecycle_manager-8]: sending signal 'SIGINT' to process[lifecycle_manager-8]
+[INFO] [amcl-7]: sending signal 'SIGINT' to process[amcl-7]
+[INFO] [map_server-6]: sending signal 'SIGINT' to process[map_server-6]
+[INFO] [webots_controller_TurtleBot3Burger-5]: sending signal 'SIGINT' to process[webots_controller_TurtleBot3Burger-5]
+[INFO] [webots_controller_ground_truth_supervisor-4]: sending signal 'SIGINT' to process[webots_controller_ground_truth_supervisor-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [webots_tcp_client-1]: sending signal 'SIGINT' to process[webots_tcp_client-1]
+[rviz2-14] [INFO] [1797453706.582315481] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797453706.589971731] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797453706.590101148] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-13] [INFO] [1797453706.590167315] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[bt_navigator-12] [INFO] [1797453706.601343731] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-12] [INFO] [1797453706.601789523] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-12] [INFO] [1797453706.602023273] [bt_navigator]: Deactivating
+[bt_navigator-12] [INFO] [1797453706.602193065] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[behavior_server-11] [INFO] [1797453706.606242940] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-11] [INFO] [1797453706.608522606] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-11] [INFO] [1797453706.609428481] [behavior_server]: Deactivating
+[behavior_server-11] [INFO] [1797453706.610013315] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[bt_navigator-12] [INFO] [1797453706.613178565] [bt_navigator]: Cleaning up
+[planner_server-10] [INFO] [1797453706.622779023] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-10] [INFO] [1797453706.623143190] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-10] [INFO] [1797453706.623244106] [planner_server]: Deactivating
+[planner_server-10] [INFO] [1797453706.623313773] [global_costmap.global_costmap]: Deactivating
+[behavior_server-11] [INFO] [1797453706.624306981] [behavior_server]: Cleaning up
+[controller_server-9] [INFO] [1797453706.636529565] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797453706.636633481] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-9] [INFO] [1797453706.636790440] [controller_server]: Deactivating
+[controller_server-9] [INFO] [1797453706.636955648] [controller_server]: Deactivating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-9] [INFO] [1797453706.637026398] [local_costmap.local_costmap]: Deactivating
+[lifecycle_manager-8] [INFO] [1797453706.641795065] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-8] [INFO] [1797453706.642029065] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-8] [INFO] [1797453706.642073148] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[behavior_server-11] [INFO] [1797453706.645572190] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[amcl-7] [INFO] [1797453706.647481315] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797453706.648233231] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-7] [INFO] [1797453706.648401565] [amcl]: Deactivating
+[amcl-7] [INFO] [1797453706.648432273] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[controller_server-9] [INFO] [1797453706.650795523] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[map_server-6] [INFO] [1797453706.665251148] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797453706.665448940] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-6] [INFO] [1797453706.665620065] [map_server]: Deactivating
+[map_server-6] [INFO] [1797453706.665668815] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[map_server-6] [INFO] [1797453706.676127440] [map_server]: Cleaning up
+[map_server-6] [INFO] [1797453706.679541606] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797453706.665452606] [amcl]: Cleaning up
+[controller_server-9] [INFO] [1797453706.671661356] [controller_server]: Cleaning up
+[controller_server-9] [INFO] [1797453706.671720315] [controller_server]: Cleaning up controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-9] [INFO] [1797453706.672242648] [local_costmap.local_costmap]: Cleaning up
+[amcl-7] [INFO] [1797453706.704355440] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-6] [INFO] [1797453706.717494065] [map_server]: Destroying
+[static_transform_publisher-3] [INFO] [1797453706.852658773] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797453706.855219231] [amcl]: Destroying
+[lifecycle_manager-8] [INFO] [1797453706.875338690] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[rviz2-14] MESA: error: dri3_alloc_render_buffer:1626 xcb_dri3_pixmap_from_buffer[s] failed
+[rviz2-14] MESA: error: X error: 3
+[controller_server-9] [INFO] [1797453706.906733065] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[robot_state_publisher-2] [INFO] [1797453706.939821523] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[webots_tcp_client-1] Traceback (most recent call last):
+[webots_tcp_client-1]   File "/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots_tcp_client.py", line 82, in <module>
+[webots_tcp_client-1]     data = tcp_socket.recv(1024)
+[webots_tcp_client-1]            ^^^^^^^^^^^^^^^^^^^^^
+[webots_tcp_client-1] KeyboardInterrupt
+[planner_server-10] [INFO] [1797453706.969202982] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1797453706.969308190] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[behavior_server-11] [INFO] [1797453706.983798565] [behavior_server]: Destroying
+[controller_server-9] [INFO] [1797453706.961828857] [local_costmap.local_costmap]: Destroying
+[rviz2-14] MESA: error: dri3_alloc_render_buffer:1626 xcb_dri3_pixmap_from_buffer[s] failed
+[rviz2-14] MESA: error: X error: 3
+[planner_server-10] [INFO] [1797453706.989076565] [planner_server]: Cleaning up
+[lifecycle_manager-13] [INFO] [1797453706.996095565] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[ERROR] [webots_tcp_client-1]: process has died [pid 322, exit code -2, cmd 'python3 /opt/ros/jazzy/share/webots_ros2_driver/scripts/webots_tcp_client.py --port=1234 --batch --mode=realtime tmp48p8wn_b_world_with_URDF_robot.wbt'].
+Failed to delete /tmp/webots-shared/practice05_drift_20261124_121617. Reason: [Errno 13] Permission denied: 'metadata.yaml'.
+[planner_server-10] [INFO] [1797453707.075131523] [global_costmap.global_costmap]: Cleaning up
+[planner_server-10] [INFO] [1797453707.126835148] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1797453707.127571982] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[controller_server-9] [INFO] [1797453707.159760273] [controller_server]: Destroying
+[planner_server-10] [INFO] [1797453707.198187690] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [amcl-7]: process has finished cleanly [pid 328]
+[planner_server-10] [INFO] [1797453707.222656815] [global_costmap.global_costmap]: Destroying
+[INFO] [lifecycle_manager-8]: process has finished cleanly [pid 329]
+[planner_server-10] [INFO] [1797453707.278524065] [planner_server]: Destroying
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 324]
+[INFO] [map_server-6]: process has finished cleanly [pid 327]
+[bt_navigator-12] [INFO] [1797453707.316437148] [bt_navigator]: Completed Cleaning up
+[bt_navigator-12] [INFO] [1797453707.316505607] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 323]
+[INFO] [lifecycle_manager-13]: process has finished cleanly [pid 334]
+[bt_navigator-12] [INFO] [1797453707.340378357] [bt_navigator]: Destroying
+[INFO] [behavior_server-11]: process has finished cleanly [pid 332]
+[INFO] [controller_server-9]: process has finished cleanly [pid 330]
+[INFO] [rviz2-14]: process has finished cleanly [pid 335]
+[INFO] [planner_server-10]: process has finished cleanly [pid 331]
+[INFO] [bt_navigator-12]: process has finished cleanly [pid 333]
+[ERROR] [webots_controller_TurtleBot3Burger-5]: process[webots_controller_TurtleBot3Burger-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [webots_controller_ground_truth_supervisor-4]: process[webots_controller_ground_truth_supervisor-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [webots_controller_TurtleBot3Burger-5]: sending signal 'SIGTERM' to process[webots_controller_TurtleBot3Burger-5]
+[INFO] [webots_controller_ground_truth_supervisor-4]: sending signal 'SIGTERM' to process[webots_controller_ground_truth_supervisor-4]
+[ERROR] [webots_controller_TurtleBot3Burger-5]: process has died [pid 326, exit code -15, cmd '/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller --robot-name=TurtleBot3Burger --protocol=tcp --ip-address=host.docker.internal --port=1234 ros2 --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p robot_description:=/opt/ros/jazzy/share/webots_ros2_turtlebot/resource/turtlebot_webots.urdf -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml'].
+[ERROR] [webots_controller_ground_truth_supervisor-4]: process has died [pid 325, exit code -15, cmd '/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller --robot-name=ground_truth_supervisor --protocol=tcp --ip-address=host.docker.internal --port=1234 ros2 --ros-args -p robot_description:=/home/mrigor/install/practice_06/share/practice_06/urdf/ground_truth_supervisor.urdf -p use_sim_time:=true'].

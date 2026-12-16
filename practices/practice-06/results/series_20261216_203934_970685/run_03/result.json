@@ -1,0 +1,53 @@
+{
+  "run": "run_03",
+  "success": false,
+  "failure": "Startup timeout: need /clock, active AMCL/Nav2, GT (/tf map -> base_link_gt) and Bool messages on /ground_truth/collision",
+  "nav2_status": null,
+  "nav2_error_code": null,
+  "sim_start_ns": null,
+  "sim_end_ns": null,
+  "sim_elapsed_s": null,
+  "sim_limit_s": 180.0,
+  "goal_radius_m": 0.3,
+  "goals": [
+    {
+      "x": 2.2,
+      "y": -0.85,
+      "yaw": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": 1.62,
+      "yaw": 0.0
+    },
+    {
+      "x": -2.2,
+      "y": -0.85,
+      "yaw": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": -1.65,
+      "yaw": 0.0
+    }
+  ],
+  "goal_times_s": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "collision": null,
+  "contact_samples": 0,
+  "first_collision_s": null,
+  "gt_source": "/tf map -> base_link_gt",
+  "checks": {
+    "nav2_succeeded": false,
+    "all_points_in_order": false,
+    "inside_final_radius": false,
+    "within_sim_time_limit": false,
+    "contact_data_available": false,
+    "collision_free": false,
+    "bag_saved": false
+  }
+}
