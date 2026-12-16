@@ -1,0 +1,491 @@
+[INFO] [launch]: All log files can be found below /home/mrigor/.ros/log/2026-12-16-20-43-48-800329-mrigor-QEMU-Virtual-Machine-1132
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [webots_tcp_client-1]: process started with pid [1135]
+[INFO] [robot_state_publisher-2]: process started with pid [1136]
+[INFO] [static_transform_publisher-3]: process started with pid [1137]
+[INFO] [webots_controller_ground_truth_supervisor-4]: process started with pid [1138]
+[INFO] [webots_controller_TurtleBot3Burger-5]: process started with pid [1139]
+[INFO] [map_server-6]: process started with pid [1140]
+[INFO] [amcl-7]: process started with pid [1142]
+[INFO] [lifecycle_manager-8]: process started with pid [1143]
+[INFO] [controller_server-9]: process started with pid [1145]
+[INFO] [planner_server-10]: process started with pid [1148]
+[INFO] [behavior_server-11]: process started with pid [1151]
+[INFO] [bt_navigator-12]: process started with pid [1161]
+[INFO] [lifecycle_manager-13]: process started with pid [1162]
+[INFO] [rviz2-14]: process started with pid [1164]
+[static_transform_publisher-3] [WARN] [1797453828.928161456] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-3] [INFO] [1797453828.937931790] [static_transform_publisher_843fKhVpmnOSJFMz]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'base_link' to 'base_footprint'
+[controller_server-9] [INFO] [1797453828.953159040] [controller_server]: 
+[controller_server-9] 	controller_server lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797453828.955934331] [controller_server]: Creating controller server
+[robot_state_publisher-2] [INFO] [1797453828.956423498] [robot_state_publisher]: Robot initialized
+[controller_server-9] [INFO] [1797453828.957620873] [local_costmap.local_costmap]: 
+[controller_server-9] 	local_costmap lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797453828.958176456] [local_costmap.local_costmap]: Creating Costmap
+[amcl-7] [INFO] [1797453828.958415331] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797453828.958772248] [amcl]: Creating
+[lifecycle_manager-8] [INFO] [1797453828.965350873] [lifecycle_manager_localization]: Creating
+[lifecycle_manager-8] [INFO] [1797453828.968124790] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[behavior_server-11] [INFO] [1797453828.980826373] [behavior_server]: 
+[behavior_server-11] 	behavior_server lifecycle node launched. 
+[behavior_server-11] 	Waiting on external lifecycle transitions to activate
+[behavior_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797453828.980922123] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1797453828.980947248] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[bt_navigator-12] [INFO] [1797453828.981749873] [bt_navigator]: 
+[bt_navigator-12] 	bt_navigator lifecycle node launched. 
+[bt_navigator-12] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-12] [INFO] [1797453828.982832873] [bt_navigator]: Creating
+[map_server-6] [INFO] [1797453828.988964790] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797453828.989431915] [map_server]: Creating
+[planner_server-10] [INFO] [1797453828.993026956] [planner_server]: 
+[planner_server-10] 	planner_server lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1797453828.994296706] [planner_server]: Creating
+[map_server-6] [INFO] [1797453828.996974331] [map_server]: Configuring
+[map_server-6] [INFO] [1797453828.997052915] [map_io]: Loading yaml file: /home/mrigor/install/practice_06/share/practice_06/maps/digits05.yaml
+[map_server-6] [INFO] [1797453828.997400956] [map_io]: resolution: 0.025
+[map_server-6] [INFO] [1797453828.997427081] [map_io]: origin[0]: -4
+[map_server-6] [INFO] [1797453828.997441998] [map_io]: origin[1]: -4
+[map_server-6] [INFO] [1797453828.997449331] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797453828.997451331] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797453828.997452748] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797453828.997455248] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797453828.997456790] [map_io]: negate: 0
+[map_server-6] [INFO] [1797453828.997589915] [map_io]: Loading image_file: /home/mrigor/install/practice_06/share/practice_06/maps/digits05.pgm
+[rviz2-14] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-mrigor'
+[lifecycle_manager-13] [INFO] [1797453829.001972373] [lifecycle_manager_navigation]: Creating
+[planner_server-10] [INFO] [1797453829.011528331] [global_costmap.global_costmap]: 
+[planner_server-10] 	global_costmap lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1797453829.013399415] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-13] [INFO] [1797453829.018800373] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-13] [INFO] [1797453829.029700790] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-13] [INFO] [1797453829.029743456] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-9] [INFO] [1797453829.030252373] [controller_server]: Configuring controller interface
+[controller_server-9] [INFO] [1797453829.030282081] [controller_server]: getting progress checker plugins..
+[controller_server-9] [INFO] [1797453829.030418498] [controller_server]: getting goal checker plugins..
+[controller_server-9] [INFO] [1797453829.030470123] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-9] [INFO] [1797453829.030492915] [local_costmap.local_costmap]: Configuring
+[controller_server-9] [INFO] [1797453829.037167831] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[map_server-6] [INFO] [1797453829.038680373] [map_io]: Read map /home/mrigor/install/practice_06/share/practice_06/maps/digits05.pgm: 320 X 320 map @ 0.025 m/cell
+[controller_server-9] [INFO] [1797453829.045063331] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-9] [INFO] [1797453829.053305790] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797453829.053724790] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[lifecycle_manager-8] [INFO] [1797453829.055559540] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797453829.055716206] [amcl]: Configuring
+[amcl-7] [INFO] [1797453829.055759456] [amcl]: initTransforms
+[controller_server-9] [INFO] [1797453829.056888748] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[amcl-7] [INFO] [1797453829.069155623] [amcl]: initPubSub
+[controller_server-9] [INFO] [1797453829.075926748] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-9] [INFO] [1797453829.077014165] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-9] [INFO] [1797453829.077412498] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-9] [INFO] [1797453829.077523331] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-9] [INFO] [1797453829.080406498] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[amcl-7] [INFO] [1797453829.084632998] [amcl]: Subscribed to map topic.
+[controller_server-9] [INFO] [1797453829.088089331] [controller_server]: Created internal controller for rotation shimming: FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-9] [INFO] [1797453829.089550623] [controller_server]: Setting transform_tolerance to 0.200000
+[lifecycle_manager-8] [INFO] [1797453829.090444290] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797453829.090611956] [map_server]: Activating
+[map_server-6] [INFO] [1797453829.090760790] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797453829.092243415] [amcl]: Received a 320 X 320 map @ 0.025 m/pix
+[controller_server-9] [INFO] [1797453829.102693040] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-9] [INFO] [1797453829.103542248] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.103642665] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-9] [INFO] [1797453829.104677331] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.105075165] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-9] [INFO] [1797453829.105174956] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.105281331] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-9] [INFO] [1797453829.106249706] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.106287290] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-9] [INFO] [1797453829.106375206] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.106397373] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-9] [INFO] [1797453829.106460081] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.106478456] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-9] [INFO] [1797453829.106512623] [controller_server]: Critic plugin initialized
+[controller_server-9] [INFO] [1797453829.106525998] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-13] [INFO] [1797453829.114274498] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-10] [INFO] [1797453829.114417623] [planner_server]: Configuring
+[planner_server-10] [INFO] [1797453829.114448998] [global_costmap.global_costmap]: Configuring
+[planner_server-10] [INFO] [1797453829.119589040] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-10] [INFO] [1797453829.123444040] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-10] [INFO] [1797453829.124406998] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-10] [INFO] [1797453829.124449248] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-10] [INFO] [1797453829.124835623] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-10] [INFO] [1797453829.136842498] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 320 X 320 at 0.025000 m/pix
+[planner_server-10] [INFO] [1797453829.138147581] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-10] [INFO] [1797453829.138168998] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1797453829.139526456] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-13] [INFO] [1797453829.151610998] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-11] [INFO] [1797453829.151928123] [behavior_server]: Configuring
+[behavior_server-11] [INFO] [1797453829.156317123] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-11] [INFO] [1797453829.157980248] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-11] [INFO] [1797453829.160781665] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-11] [INFO] [1797453829.162198956] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-11] [INFO] [1797453829.168577665] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-11] [INFO] [1797453829.180184456] [behavior_server]: Configuring spin
+[behavior_server-11] [INFO] [1797453829.193010748] [behavior_server]: Configuring backup
+[lifecycle_manager-8] [INFO] [1797453829.195349456] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797453829.195374665] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797453829.195560831] [amcl]: Activating
+[amcl-7] [INFO] [1797453829.195577581] [amcl]: initialPoseReceived
+[amcl-7] [INFO] [1797453829.195738623] [amcl]: Setting pose (0.000000): 0.000 -2.400 0.000
+[amcl-7] [INFO] [1797453829.195970873] [amcl]: Creating bond (amcl) to lifecycle manager.
+[behavior_server-11] [INFO] [1797453829.203135623] [behavior_server]: Configuring drive_on_heading
+[behavior_server-11] [INFO] [1797453829.208763540] [behavior_server]: Configuring assisted_teleop
+[behavior_server-11] [INFO] [1797453829.215951581] [behavior_server]: Configuring wait
+[lifecycle_manager-13] [INFO] [1797453829.219475998] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-12] [INFO] [1797453829.219605498] [bt_navigator]: Configuring
+[bt_navigator-12] [INFO] [1797453829.226697873] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-12] [INFO] [1797453829.292389415] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-8] [INFO] [1797453829.308517707] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-8] [INFO] [1797453829.308745373] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1797453829.308761207] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[lifecycle_manager-13] [INFO] [1797453829.317105332] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-9] [INFO] [1797453829.317305790] [controller_server]: Activating
+[controller_server-9] [INFO] [1797453829.317327748] [local_costmap.local_costmap]: Activating
+[controller_server-9] [INFO] [1797453829.317333415] [local_costmap.local_costmap]: Checking transform
+[controller_server-9] [INFO] [1797453829.317356165] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] The Webots simulation world is not yet ready, pending until loading is done...
+[webots_controller_ground_truth_supervisor-4] The Webots simulation world is not yet ready, pending until loading is done...
+[controller_server-9] [INFO] [1797453829.856778832] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453830.317766332] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453830.817793957] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453831.165556166] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-14] [INFO] [1797453831.166325999] [rviz2]: OpenGl version: 2.1 (GLSL 1.2)
+[rviz2-14] [INFO] [1797453831.206283457] [rviz2]: Stereo is NOT SUPPORTED
+[controller_server-9] [INFO] [1797453831.317575832] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453831.817527333] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453832.172534333] [rviz2]: Trying to create a map of size 320 x 320 using 1 swatches
+[rviz2-14] [ERROR] [1797453832.185001833] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+[rviz2-14] rviz/glsl120/indexed_8bit_image.frag
+[rviz2-14]  GLSL link result : 
+[rviz2-14] active samplers with a different type refer to the same texture image unit
+[controller_server-9] [INFO] [1797453832.317607166] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453832.817791250] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453833.317477417] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453833.818671417] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453834.318692584] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.424745709] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453834.424840876] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.438394001] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453834.438485501] [TurtleBot3Burger]: Desired controller update period (20ms / 50Hz) is different from the Webots timestep (32ms). Please adjust the `update_rate` parameter in the `controller_manager` or the `basicTimeStep` parameter in the Webots `WorldInfo` node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.439670126] [controller_manager]: Received robot description from topic.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.439713959] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453834.439968542] [controller_manager]: Exception caught while loading and initializing components: URDF cannot be parsed by a `ros2_control` component parser: no 'ros2_control' tag found in the URDF
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.440106126] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[robot_state_publisher-2] [INFO] [1797453834.553674001] [robot_state_publisher]: Robot initialized
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453834.553843001] [controller_manager]: Received robot description from topic.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453834.553925584] [controller_manager]: ResourceManager has already loaded a urdf and is initialized. Ignoring attempt to reload a robot description.
+[controller_server-9] [INFO] [1797453834.817940126] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453835.239529043] [plugin_node_example]:   - properties: {'parameterExample': 'someValue'}
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453835.240291501] [plugin_node_example]:   - robot name: TurtleBot3Burger
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453835.240724876] [plugin_node_example]:   - basic timestep: 32
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453835.241450209] [plugin_node_example]:   - is supervisor? False
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453835.247101251] [TurtleBot3Burger]: Controller successfully connected to robot in Webots simulation.
+[INFO] [spawner-15]: process started with pid [1365]
+[INFO] [spawner-16]: process started with pid [1366]
+[controller_server-9] [INFO] [1797453835.317513168] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[webots_controller_ground_truth_supervisor-4] [INFO] [1797453835.662487126] [ground_truth_supervisor]: Controller successfully connected to robot in Webots simulation.
+[controller_server-9] [INFO] [1797453835.817438168] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453836.317549502] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453836.818297710] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawner-15] [INFO] [1797453836.949659960] [spawner_diffdrive_controller]: Setting controller param "node_options_args" to "['-p', 'diffdrive_controller:wheel_separation_multiplier:=1.1']" for diffdrive_controller
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453836.954680335] [controller_manager]: Loading controller : 'diffdrive_controller' of type 'diff_drive_controller/DiffDriveController'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453836.954769377] [controller_manager]: Loading controller 'diffdrive_controller'
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453836.964720044] [controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453836.966808002] [controller_manager]: Controller 'diffdrive_controller' node arguments: --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml --param use_sim_time:=true --ros-args -p diffdrive_controller:wheel_separation_multiplier:=1.1 
+[spawner-15] [INFO] [1797453837.141471044] [spawner_diffdrive_controller]: Loaded diffdrive_controller
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.153349627] [controller_manager]: Configuring controller: 'diffdrive_controller'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.188930169] [controller_manager]: Activating controllers: [ diffdrive_controller ]
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453837.190137752] [controller_manager]: Unable to activate controller 'diffdrive_controller' since the command interface 'left wheel motor/velocity' is not available.
+[spawner-15] [ERROR] [1797453837.210489002] [spawner_diffdrive_controller]: Failed to activate controller : diffdrive_controller
+[controller_server-9] [INFO] [1797453837.317493210] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [spawner-15]: process has died [pid 1365, exit code 1, cmd '/opt/ros/jazzy/lib/controller_manager/spawner diffdrive_controller --controller-ros-args=-p diffdrive_controller:wheel_separation_multiplier:=1.1 --controller-manager-timeout 50 --ros-args'].
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.723759961] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.723809961] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453837.730591752] [controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.730619627] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml --param use_sim_time:=true 
+[controller_server-9] [INFO] [1797453837.817985877] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawner-16] [INFO] [1797453837.851598336] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.857071752] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.857285669] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[webots_controller_TurtleBot3Burger-5] [INFO] [1797453837.914806086] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.945250461] [joint_state_broadcaster]: No state interfaces found to publish.
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.945521919] [joint_state_broadcaster]: Error initializing joint data. JointStateBroadcaster will not run.
+[webots_controller_TurtleBot3Burger-5] [WARN] [1797453837.945545502] [joint_state_broadcaster]: Callback returned ERROR during the transition: activate
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.945567669] [controller_manager]: After activation, controller 'joint_state_broadcaster' is in state 'unconfigured' (1), expected 'active' (3). Releasing interfaces!
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.945580044] [controller_manager]: At least one controller failed to be activated. Releasing all interfaces and stopping all activated controllers because the switch strictness is set to STRICT.
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.947658044] [controller_manager]: Could not activate controller : 'joint_state_broadcaster'
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.947738127] [controller_manager]: Failed switching controllers.... 
+[webots_controller_TurtleBot3Burger-5] [ERROR] [1797453837.947765544] [controller_manager]: Unable to activate controllers: [ joint_state_broadcaster  ]
+[spawner-16] [ERROR] [1797453837.982568211] [spawner_joint_state_broadcaster]: Failed to activate controller : joint_state_broadcaster
+[amcl-7] [INFO] [1797453838.268298086] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 1.536 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[ERROR] [spawner-16]: process has died [pid 1366, exit code 1, cmd '/opt/ros/jazzy/lib/controller_manager/spawner joint_state_broadcaster --controller-manager-timeout 50 --ros-args'].
+[controller_server-9] [INFO] [1797453838.317605503] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453838.370132919] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 0.416 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453838.817529169] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453839.317589045] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453839.817496795] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453840.317587253] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453840.817470254] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453841.000837920] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 4.256 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453841.121805379] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 3.104 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453841.319628171] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453841.817476088] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453842.339953963] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453842.817444838] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453843.317524755] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453843.808310255] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 6.944 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453843.817437588] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453843.937960172] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 5.792 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453844.317523547] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453844.817466256] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453845.317449798] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453845.817475923] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453846.317493756] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453846.552891715] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 9.632 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453846.658132631] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 8.480 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453846.817403048] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453847.317451090] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453847.817468757] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453848.317489091] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453848.817529758] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453849.272321008] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 12.288 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453849.317485508] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453849.378151216] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 11.168 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453849.817625466] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453850.318825342] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453850.817437508] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453851.317584967] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453851.824140384] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453852.008438426] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 14.976 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453852.162044259] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 13.856 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453852.317580384] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453852.818644176] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453853.317455135] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453853.819396010] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453854.317470093] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453854.794239927] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 17.664 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453854.817478927] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453854.926063885] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 16.544 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453855.317468302] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453855.817553344] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453856.317450511] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453856.817546136] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453857.317629053] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453857.565079762] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 20.352 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453857.678007345] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 19.232 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453857.817443720] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453858.317444804] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453858.817488179] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453859.318195596] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453859.817468263] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453860.290832930] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 23.072 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453860.317465346] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453860.397599430] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 21.920 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453860.817563180] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453861.317503930] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453861.817495139] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453862.318535306] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453862.817448556] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453863.022101181] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 25.728 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453863.149831556] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 24.608 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453863.319498514] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453863.818200265] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453864.326020182] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453864.817453140] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453865.318960765] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453865.753656307] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 28.416 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-9] [INFO] [1797453865.820216182] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797453865.870154849] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 27.296 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453866.317517641] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453866.817516433] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453867.317440516] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453867.817503433] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453868.318248767] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453868.451723267] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 31.104 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453868.590815100] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 29.984 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453868.817750975] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453869.317440309] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453869.817544184] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453870.317531851] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453870.817437726] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453871.212564268] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 33.824 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453871.309523977] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 32.672 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453871.319042810] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453871.817498935] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453872.317434519] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453872.817558394] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453873.317963144] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453873.817631603] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453873.900147103] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 36.480 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453874.030094853] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 35.360 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453874.317541020] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453874.818105687] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453875.317486520] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453875.817485229] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453876.317429146] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453876.664254396] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 39.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453876.788207313] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 38.048 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453876.817434479] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453877.317467563] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453877.817568063] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453878.317563272] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453878.817618855] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453879.320804230] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453879.440294772] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 41.888 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453879.565609064] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 40.736 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453879.817697481] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453880.317430439] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453880.819254481] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453881.317520398] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453881.817990857] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453882.133931232] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 44.544 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453882.285362315] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 43.424 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453882.321632523] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453882.817462524] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453883.317548316] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453883.817501149] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453884.317499983] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453884.817463900] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453884.901067608] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 47.264 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453885.006222608] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 46.112 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453885.317420358] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453885.819648983] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453886.317441400] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453886.817477192] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453887.317662234] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797453887.642249401] [amcl]: Message Filter dropping message: frame 'LDS-01' at time 49.920 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797453887.757341401] [rviz2]: Message Filter dropping message: frame 'LDS-01' at time 48.800 for reason 'discarding message because the queue is full'
+[controller_server-9] [INFO] [1797453887.817537651] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-9] [INFO] [1797453888.317449776] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+Failed to delete /tmp/webots-shared/practice05_drift_20261124_121617. Reason: [Errno 13] Permission denied: 'metadata.yaml'.
+[INFO] [rviz2-14]: sending signal 'SIGINT' to process[rviz2-14]
+[INFO] [lifecycle_manager-13]: sending signal 'SIGINT' to process[lifecycle_manager-13]
+[INFO] [bt_navigator-12]: sending signal 'SIGINT' to process[bt_navigator-12]
+[INFO] [behavior_server-11]: sending signal 'SIGINT' to process[behavior_server-11]
+[INFO] [planner_server-10]: sending signal 'SIGINT' to process[planner_server-10]
+[INFO] [controller_server-9]: sending signal 'SIGINT' to process[controller_server-9]
+[INFO] [lifecycle_manager-8]: sending signal 'SIGINT' to process[lifecycle_manager-8]
+[INFO] [amcl-7]: sending signal 'SIGINT' to process[amcl-7]
+[INFO] [map_server-6]: sending signal 'SIGINT' to process[map_server-6]
+[INFO] [webots_controller_TurtleBot3Burger-5]: sending signal 'SIGINT' to process[webots_controller_TurtleBot3Burger-5]
+[INFO] [webots_controller_ground_truth_supervisor-4]: sending signal 'SIGINT' to process[webots_controller_ground_truth_supervisor-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [webots_tcp_client-1]: sending signal 'SIGINT' to process[webots_tcp_client-1]
+[rviz2-14] [INFO] [1797453888.679235735] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-14] 
+[rviz2-14] >>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+[rviz2-14] This error state is being overwritten:
+[rviz2-14] 
+[rviz2-14]   'rcl node's context is invalid, at ./src/rcl/node.c:404'
+[rviz2-14] 
+[rviz2-14] with this new error message:
+[rviz2-14] 
+[rviz2-14]   'the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130'
+[rviz2-14] 
+[rviz2-14] rcutils_reset_error() should be called after error handling to avoid this.
+[rviz2-14] <<<
+[rviz2-14] terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+[rviz2-14]   what():  failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[lifecycle_manager-13] [INFO] [1797453888.693268068] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797453888.693384902] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[bt_navigator-12] [INFO] [1797453888.699195110] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-12] [INFO] [1797453888.699405610] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-12] [INFO] [1797453888.699548693] [bt_navigator]: Cleaning up
+[behavior_server-11] [INFO] [1797453888.702444652] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-11] [INFO] [1797453888.702551318] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-11] [INFO] [1797453888.702660902] [behavior_server]: Cleaning up
+[planner_server-10] [INFO] [1797453888.703209318] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-10] [INFO] [1797453888.704520110] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[controller_server-9] [INFO] [1797453888.704991443] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797453888.705225610] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-9] [INFO] [1797453888.705381985] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-9] [INFO] [1797453888.706280735] [local_costmap.local_costmap]: start
+[controller_server-9] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[planner_server-10] [INFO] [1797453888.706422777] [planner_server]: Cleaning up
+[lifecycle_manager-8] [INFO] [1797453888.709426360] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-8] [INFO] [1797453888.709513860] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-8] [INFO] [1797453888.709553860] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[amcl-7] [INFO] [1797453888.710471652] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797453888.710543943] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-7] [INFO] [1797453888.710596152] [amcl]: Deactivating
+[amcl-7] [INFO] [1797453888.710626610] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-6] [INFO] [1797453888.716793652] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797453888.717076485] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-6] [INFO] [1797453888.717305318] [map_server]: Deactivating
+[map_server-6] [INFO] [1797453888.717340443] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[static_transform_publisher-3] [INFO] [1797453888.723034943] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [ERROR] [1797453888.727633735] [local_costmap.local_costmap]: Caught exception in callback for transition 13
+[controller_server-9] [ERROR] [1797453888.727650027] [local_costmap.local_costmap]: Original error: could not create subscription: rcl node's context is invalid, at ./src/rcl/node.c:404
+[controller_server-9] [ERROR] [1797453888.727670027] [local_costmap.local_costmap]: Failed to finish transition 3. Current state is now: errorprocessing (Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368)
+[controller_server-9] [ERROR] [1797453888.727707402] [controller_server]: Failed to finish transition 3. Current state is now: inactive (Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368)
+[amcl-7] [INFO] [1797453888.728016235] [amcl]: Cleaning up
+[robot_state_publisher-2] [INFO] [1797453888.728078318] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[webots_tcp_client-1] Traceback (most recent call last):
+[webots_tcp_client-1]   File "/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots_tcp_client.py", line 82, in <module>
+[webots_tcp_client-1]     data = tcp_socket.recv(1024)
+[webots_tcp_client-1]            ^^^^^^^^^^^^^^^^^^^^^
+[webots_tcp_client-1] KeyboardInterrupt
+[map_server-6] [INFO] [1797453888.740292235] [map_server]: Cleaning up
+[map_server-6] [INFO] [1797453888.740380152] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[behavior_server-11] [INFO] [1797453888.752366777] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[amcl-7] [INFO] [1797453888.770649360] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[planner_server-10] [INFO] [1797453888.793017485] [global_costmap.global_costmap]: Cleaning up
+[planner_server-10] [INFO] [1797453888.816262568] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[lifecycle_manager-8] [INFO] [1797453888.817995110] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[amcl-7] [INFO] [1797453888.819604485] [amcl]: Destroying
+[planner_server-10] [INFO] [1797453888.824838027] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[map_server-6] [INFO] [1797453888.825197110] [map_server]: Destroying
+[behavior_server-11] [INFO] [1797453888.829247693] [behavior_server]: Destroying
+[bt_navigator-12] [INFO] [1797453888.833014152] [bt_navigator]: Completed Cleaning up
+[bt_navigator-12] [INFO] [1797453888.833073402] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[controller_server-9] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[controller_server-9]          at line 127 in ./src/class_loader.cpp
+[controller_server-9] terminate called without an active exception
+[planner_server-10] [INFO] [1797453888.870447860] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-10] [INFO] [1797453888.886447485] [global_costmap.global_costmap]: Destroying
+[bt_navigator-12] [INFO] [1797453888.900778818] [bt_navigator]: Destroying
+[ERROR] [webots_tcp_client-1]: process has died [pid 1135, exit code -2, cmd 'python3 /opt/ros/jazzy/share/webots_ros2_driver/scripts/webots_tcp_client.py --port=1234 --batch --mode=realtime tmpij9qn2xe_world_with_URDF_robot.wbt'].
+Failed to delete /tmp/webots-shared/practice05_drift_20261124_121617. Reason: [Errno 13] Permission denied: 'metadata.yaml'.
+[planner_server-10] [INFO] [1797453888.952148943] [planner_server]: Destroying
+[ERROR] [rviz2-14]: process has died [pid 1164, exit code -6, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /home/mrigor/install/practice_06/share/practice_06/rviz/config.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_jycos33_'].
+[ERROR] [controller_server-9]: process has died [pid 1145, exit code -6, cmd '/opt/ros/jazzy/lib/nav2_controller/controller_server --ros-args -r __node:=controller_server --params-file /tmp/launch_params_48_zww22 --params-file /tmp/launch_params_qsdso9mh'].
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 1137]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 1136]
+[INFO] [lifecycle_manager-8]: process has finished cleanly [pid 1143]
+[INFO] [behavior_server-11]: process has finished cleanly [pid 1151]
+[INFO] [map_server-6]: process has finished cleanly [pid 1140]
+[INFO] [bt_navigator-12]: process has finished cleanly [pid 1161]
+[INFO] [planner_server-10]: process has finished cleanly [pid 1148]
+[lifecycle_manager-13] [ERROR] [1797453890.749578611] [lifecycle_manager_navigation]: Failed to change state for node: controller_server. Exception: controller_server/get_state service client: async_send_request failed.
+[lifecycle_manager-13] [ERROR] [1797453890.749685694] [lifecycle_manager_navigation]: Failed to bring up all requested nodes. Aborting bringup.
+[lifecycle_manager-13] [INFO] [1797453890.765778069] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [amcl-7]: process has finished cleanly [pid 1142]
+[INFO] [lifecycle_manager-13]: process has finished cleanly [pid 1162]
+[ERROR] [webots_controller_TurtleBot3Burger-5]: process[webots_controller_TurtleBot3Burger-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [webots_controller_ground_truth_supervisor-4]: process[webots_controller_ground_truth_supervisor-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [webots_controller_TurtleBot3Burger-5]: sending signal 'SIGTERM' to process[webots_controller_TurtleBot3Burger-5]
+[INFO] [webots_controller_ground_truth_supervisor-4]: sending signal 'SIGTERM' to process[webots_controller_ground_truth_supervisor-4]
+[ERROR] [webots_controller_ground_truth_supervisor-4]: process has died [pid 1138, exit code -15, cmd '/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller --robot-name=ground_truth_supervisor --protocol=tcp --ip-address=host.docker.internal --port=1234 ros2 --ros-args -p robot_description:=/home/mrigor/install/practice_06/share/practice_06/urdf/ground_truth_supervisor.urdf -p use_sim_time:=true'].
+[ERROR] [webots_controller_TurtleBot3Burger-5]: process has died [pid 1139, exit code -15, cmd '/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller --robot-name=TurtleBot3Burger --protocol=tcp --ip-address=host.docker.internal --port=1234 ros2 --ros-args -r /diffdrive_controller/cmd_vel:=/cmd_vel -r /diffdrive_controller/odom:=/odom -p robot_description:=/opt/ros/jazzy/share/webots_ros2_turtlebot/resource/turtlebot_webots.urdf -p use_sim_time:=true -p set_robot_state_publisher:=True --params-file /opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml'].

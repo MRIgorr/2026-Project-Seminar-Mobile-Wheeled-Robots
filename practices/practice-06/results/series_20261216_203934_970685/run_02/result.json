@@ -1,0 +1,53 @@
+{
+  "run": "run_02",
+  "success": true,
+  "failure": null,
+  "nav2_status": 4,
+  "nav2_error_code": 0,
+  "sim_start_ns": 3904000000,
+  "sim_end_ns": 101568000000,
+  "sim_elapsed_s": 97.664,
+  "sim_limit_s": 180.0,
+  "goal_radius_m": 0.3,
+  "goals": [
+    {
+      "x": 2.2,
+      "y": -0.85,
+      "yaw": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": 1.62,
+      "yaw": 0.0
+    },
+    {
+      "x": -2.2,
+      "y": -0.85,
+      "yaw": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": -1.65,
+      "yaw": 0.0
+    }
+  ],
+  "goal_times_s": [
+    16.32,
+    44.512,
+    72.256,
+    90.208
+  ],
+  "collision": false,
+  "contact_samples": 3053,
+  "first_collision_s": null,
+  "gt_source": "/tf map -> base_link_gt",
+  "checks": {
+    "nav2_succeeded": true,
+    "all_points_in_order": true,
+    "inside_final_radius": true,
+    "within_sim_time_limit": true,
+    "contact_data_available": true,
+    "collision_free": true,
+    "bag_saved": true
+  }
+}
